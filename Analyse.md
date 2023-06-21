@@ -1,4 +1,4 @@
-# 🔎 Analyse
+# 🔍 Analyse
 
 ## 📆 05 juni 2023
 Vandaag zijn we naar de opdrachtgever Omniplan geweest. Hier hebben we onze opdracht gekregen en alle details ervan achterhaalt. Dit hebben we verwerkt in de debriefing
