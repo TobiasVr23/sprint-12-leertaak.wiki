@@ -1,6 +1,5 @@
-# Opdrachtgever
-
 ## Briefing/debriefing
+
 Wij zijn naar onze opdrachtgever Omniplan geweest. Hier hebben we onze opdracht gekregen en alle details ervan achterhaalt. Dit hebben we verwerkt in de debriefing
 
 [Naar debriefing](https://github.com/luukbrauckmann/sprint-12-leertaak/wiki/debriefing)
