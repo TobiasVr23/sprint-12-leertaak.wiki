@@ -6,3 +6,9 @@
     </picture>
   </a>
 </h1>
+
+[🔍 Analyse](https://github.com/TobiasVr23/sprint-12-leertaak/wiki/%F0%9F%94%8D-Analyse)
+[✏️ Ontwerpen](https://github.com/TobiasVr23/sprint-12-leertaak/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
+[🔨 Bouwen](https://github.com/TobiasVr23/sprint-12-leertaak/wiki/%F0%9F%94%A8-Bouwen)
+[⚖️ Integreren](https://github.com/TobiasVr23/sprint-12-leertaak/wiki/%E2%9A%96%EF%B8%8F-Integreren)
+[⚙️ Testen](https://github.com/TobiasVr23/sprint-12-leertaak/wiki/%E2%9A%99%EF%B8%8F-Testen)
