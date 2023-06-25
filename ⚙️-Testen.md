@@ -3,7 +3,7 @@ Ik heb een lighthouse test gedaan en daar zijn deze resultaten uitgekomen:
 
 ![Schermopname (90)](https://github.com/TobiasVr23/sprint-12-leertaak/assets/112855854/5fe55a80-33ef-4c2d-b9cf-e0aced532aa5)
 
-## Responsive
+## Responsive test
 Mobile view:
 
 ![Schermopname (91)](https://github.com/TobiasVr23/sprint-12-leertaak/assets/112855854/8c16b07e-f0ac-488f-97c4-e5409af7988f)
