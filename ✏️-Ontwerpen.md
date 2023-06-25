@@ -5,7 +5,7 @@ Bij de ontwerpfase hebben we al een voorbeeld gekregen over hoe hun huidige form
 
 ## Hi-Fi schets
 Bij het maken van de ontwerpen hebben we Figma gebruikt, hierin hebben we schetsen gemaakt voor mobile, tablet en desktop. 
-Dit is de schets die ik gebruikt heb voor het bouwen van de detailpagina:
+Dit is de schets van mijn deel van de website:
 
-![Schermopname (87)](https://github.com/TobiasVr23/sprint-12-leertaak/assets/112855854/01548b3e-a08f-4032-9331-1a512d9ecb32)
+![Schermopname (94)](https://github.com/TobiasVr23/sprint-12-leertaak/assets/112855854/c59098d9-203e-400b-bf21-528de973a135)
 
